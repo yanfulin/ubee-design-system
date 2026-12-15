@@ -1,0 +1,12 @@
+{
+  "name": "ubee",
+  "owner": { "name": "Ubee Interactive" },
+  "metadata": { "description": "Ubee Interactive internal plugins" },
+  "plugins": [
+    {
+      "name": "ubee-design",
+      "source": "./",
+      "description": "Ubee brand kit for building PowerPoint decks and HTML pages in Ubee style."
+    }
+  ]
+}

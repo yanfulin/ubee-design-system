@@ -1,0 +1,88 @@
+/* Ubee Interactive design tokens + base styles for HTML pages and HTML slides.
+   Source of truth: tokens.json. Logo and backgrounds are in ../assets/. */
+:root {
+  --ubee-navy: #093C4D;
+  --ubee-navy-deep: #002C39;
+  --ubee-orange: #F89D1B;
+  --ubee-gold: #FFC20F;
+  --ubee-bullet: #FF9511;
+
+  --ubee-text-title: #606060;
+  --ubee-text: #000000;
+  --ubee-text-2: #404040;
+  --ubee-muted: #7F7F7F;
+
+  --ubee-bg: #FFFFFF;
+  --ubee-subtle: #F4F6F7;
+  --ubee-tint: #E6EEF1;
+  --ubee-line: #D9DEE1;
+
+  --ubee-go: #2E8B57;
+  --ubee-caution: #F89D1B;
+  --ubee-stop: #D64541;
+
+  --ubee-font: "Open Sans", Arial, Helvetica, "Microsoft JhengHei", "PingFang TC", "Noto Sans TC", sans-serif;
+  --ubee-mono: Consolas, Menlo, monospace;
+  --ubee-radius: 4px;
+}
+
+/* ---------- document pages ---------- */
+.ubee-page { font-family: var(--ubee-font); color: var(--ubee-text); background: var(--ubee-bg);
+  max-width: 1100px; margin: 0 auto; padding: 0 32px 48px; line-height: 1.5; }
+.ubee-header { display: flex; align-items: center; justify-content: space-between;
+  border-bottom: 3px solid var(--ubee-orange); padding: 18px 0 12px; margin-bottom: 28px; }
+.ubee-header img { height: 44px; }
+.ubee-header .ubee-doc-meta { color: var(--ubee-muted); font-size: 13px; text-align: right; }
+.ubee-page h1 { color: var(--ubee-navy); font-weight: 700; font-size: 30px; margin: 0 0 6px; }
+.ubee-page h2 { color: var(--ubee-text-title); font-weight: 700; font-size: 21px; margin: 32px 0 10px;
+  padding-left: 10px; border-left: 4px solid var(--ubee-orange); }
+.ubee-page h3 { color: var(--ubee-navy); font-weight: 600; font-size: 16px; margin: 20px 0 6px; }
+.ubee-lead { color: var(--ubee-text-2); font-size: 16px; margin: 0 0 20px; }
+.ubee-page ul { padding-left: 1.2em; }
+.ubee-page li::marker { color: var(--ubee-bullet); }
+.ubee-footer { margin-top: 40px; padding-top: 10px; border-top: 1px solid var(--ubee-line);
+  color: var(--ubee-muted); font-size: 11px; display: flex; justify-content: space-between; }
+
+/* tables */
+.ubee-table { border-collapse: collapse; width: 100%; font-size: 14px; }
+.ubee-table th { background: var(--ubee-navy); color: #fff; font-weight: 600; text-align: left; padding: 8px 10px; }
+.ubee-table td { padding: 7px 10px; border-bottom: 1px solid var(--ubee-line); }
+.ubee-table tr:nth-child(even) td { background: var(--ubee-subtle); }
+.ubee-table .num { text-align: right; font-variant-numeric: tabular-nums; }
+
+/* cards and KPI tiles */
+.ubee-grid { display: flex; flex-wrap: wrap; gap: 16px; }
+.ubee-grid > * { flex: 1 1 220px; }
+.ubee-card { border: 1px solid var(--ubee-line); border-top: 3px solid var(--ubee-navy);
+  border-radius: var(--ubee-radius); padding: 14px 16px; background: #fff; }
+.ubee-card.accent { border-top-color: var(--ubee-orange); }
+.ubee-kpi { font-size: 30px; font-weight: 700; color: var(--ubee-navy); line-height: 1.1; }
+.ubee-kpi-label { font-size: 13px; color: var(--ubee-muted); }
+.ubee-callout { background: var(--ubee-tint); border-left: 4px solid var(--ubee-navy); padding: 12px 16px; margin: 16px 0; }
+.ubee-badge { display: inline-block; padding: 2px 8px; border-radius: 10px; font-size: 12px; font-weight: 600; color: #fff; }
+.ubee-badge.go { background: var(--ubee-go); } .ubee-badge.caution { background: var(--ubee-caution); } .ubee-badge.stop { background: var(--ubee-stop); }
+
+/* ---------- 16:9 HTML slides ---------- */
+.ubee-deck { font-family: var(--ubee-font); background: #e9ecee; padding: 24px 0; }
+.ubee-slide { position: relative; width: 1280px; height: 720px; margin: 0 auto 24px; overflow: hidden;
+  background: #fff url("../assets/backgrounds/bg-content.jpg") center / cover no-repeat;
+  box-shadow: 0 2px 10px rgba(0,0,0,.12); color: var(--ubee-text); }
+.ubee-slide.title   { background-image: url("../assets/backgrounds/bg-title.jpg"); }
+.ubee-slide.section { background-image: url("../assets/backgrounds/bg-section.jpg"); }
+.ubee-slide .s-title { position: absolute; left: 29px; top: 19px; width: 1037px; height: 62px;
+  display: flex; align-items: center; margin: 0; font-size: 32px; font-weight: 700; color: var(--ubee-text-title); }
+.ubee-slide .s-body { position: absolute; left: 29px; top: 120px; width: 1224px; height: 528px; font-size: 21px; }
+.ubee-slide .s-body ul { margin: 0; padding-left: 1.1em; } .ubee-slide .s-body li { margin: 0 0 10px; }
+.ubee-slide .s-body li::marker { color: var(--ubee-bullet); }
+.ubee-slide .s-footer { position: absolute; left: 29px; bottom: 14px; font-size: 11px; color: var(--ubee-muted); }
+.ubee-slide .s-num { position: absolute; right: 29px; bottom: 14px; font-size: 11px; color: var(--ubee-muted); }
+.ubee-slide.title .cover { position: absolute; top: 300px; left: 0; right: 0; text-align: center; }
+.ubee-slide.title .cover h1 { font-size: 46px; color: var(--ubee-navy); margin: 0 0 14px; }
+.ubee-slide.title .cover p { font-size: 20px; color: var(--ubee-text-2); margin: 0; }
+.ubee-slide.section h1 { position: absolute; top: 300px; width: 100%; text-align: center; font-size: 42px; color: var(--ubee-navy); margin: 0; }
+
+@media print {
+  .ubee-deck { background: none; padding: 0; }
+  .ubee-slide { box-shadow: none; margin: 0; page-break-after: always; }
+  /* the slides file sets @page { size: 1280px 720px; margin: 0 } itself */
+}

@@ -1,0 +1,8 @@
+{
+  "name": "ubee-design-system",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Ubee brand kit. npm install here only to run the pptxgenjs example.",
+  "scripts": { "example:js": "node examples/build_sample_deck.js" },
+  "dependencies": { "pptxgenjs": "^4.0.1" }
+}
