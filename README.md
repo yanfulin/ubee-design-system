@@ -22,7 +22,7 @@ The Ubee Interactive brand kit, packaged so any AI assistant can make **PowerPoi
 
 ## Install
 
-Pick the tool you use. The repository is `yanfulin/ubee-design-system`. Because it is private, ask Rick to add you as a collaborator, and you need and a GitHub login on your computer (`gh auth login` or git credentials).
+Pick the tool you use. The repository is `yanfulin/ubee-design-system` and it is private, so ask Rick to add you as a collaborator first. You also need a GitHub login on your computer (`gh auth login` or git credentials).
 
 ### Claude Code (recommended: plugin, gets updates)
 
