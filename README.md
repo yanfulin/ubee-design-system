@@ -22,16 +22,16 @@ The Ubee Interactive brand kit, packaged so any AI assistant can make **PowerPoi
 
 ## Install
 
-Pick the tool you use. Replace `OWNER` with the GitHub account that hosts this repository. Because the repository is private, you need access to it and a GitHub login on your computer (`gh auth login` or git credentials).
+Pick the tool you use. The repository is `yanfulin/ubee-design-system`. Because it is private, ask Rick to add you as a collaborator, and you need and a GitHub login on your computer (`gh auth login` or git credentials).
 
 ### Claude Code (recommended: plugin, gets updates)
 
 ```bash
-claude plugin marketplace add OWNER/ubee-design-system
+claude plugin marketplace add yanfulin/ubee-design-system
 claude plugin install ubee-design@ubee
 ```
 
-Inside a Claude Code session you can also type `/plugin marketplace add OWNER/ubee-design-system`, then `/plugin install ubee-design@ubee`. To update later: `claude plugin marketplace update ubee`.
+Inside a Claude Code session you can also type `/plugin marketplace add yanfulin/ubee-design-system`, then `/plugin install ubee-design@ubee`. To update later: `claude plugin marketplace update ubee`.
 
 Without the plugin system, copy the skill folder instead (see "Any tool, by copying" below).
 
@@ -53,14 +53,14 @@ powershell -ExecutionPolicy Bypass -File install.ps1 codex   # Windows
 ```
 
 Or ask Codex to fetch it with its built-in installer:
-`$skill-installer install the ubee-design skill from https://github.com/OWNER/ubee-design-system/tree/main/skills/ubee-design`
+`$skill-installer install the ubee-design skill from https://github.com/yanfulin/ubee-design-system/tree/main/skills/ubee-design`
 
 Restart Codex if the skill does not show up. Inside this repository, Codex also follows `AGENTS.md`.
 
 ### Gemini CLI
 
 ```bash
-gemini extensions install https://github.com/OWNER/ubee-design-system
+gemini extensions install https://github.com/yanfulin/ubee-design-system
 ```
 
 That installs the skill plus `GEMINI.md` as an extension. Update it with `gemini extensions update ubee-design`. Alternatively run `sh install.sh codex`: Gemini CLI also reads `~/.agents/skills`. Gemini asks your permission the first time it uses the skill.
@@ -78,7 +78,7 @@ Where the assistant has saved instructions or knowledge files (for example a cus
 ### Any tool, by copying
 
 ```bash
-git clone https://github.com/OWNER/ubee-design-system.git
+git clone https://github.com/yanfulin/ubee-design-system.git
 cd ubee-design-system
 sh install.sh            # copies the skill to ~/.claude/skills and ~/.agents/skills
 ```
